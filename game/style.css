@@ -1,0 +1,39 @@
+/* Twinlight Atelier page shell: a dark gallery wall around the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #37265c 0%, #1b1230 62%, #120b22 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#frame {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+}
+
+#stage {
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(201, 163, 92, 0.35);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  max-width: 900px;
+  margin: 0;
+  text-align: center;
+  color: #a99cc4;
+  font-size: 14px;
+  line-height: 1.5;
+}
